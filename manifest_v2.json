@@ -89,10 +89,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file_name": "downloads/resource-xmrw5.bin",
-      "versionCode": 65793,
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复了一些bug"
+        },
         {
           "version": "1.1.1",
           "content": "【RW5】尝试修复在 RW5 上安装失败的问题"
@@ -100,10 +104,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.1.1",
+      "version": "1.1.2",
       "file_name": "downloads/resource-xmrw5.bin",
-      "versionCode": 65793,
+      "versionCode": 65794,
       "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复了一些bug"
+        },
         {
           "version": "1.1.1",
           "content": "【RW5】尝试修复在 RW5 上安装失败的问题"
@@ -111,9 +119,15 @@
       ]
     },
     "xmrw6": {
-      "version": "1.1.0",
-      "file_name": "downloads/resource-xmrw5.bin",
-      "versionCode": 65792
+      "version": "1.1.2",
+      "file_name": "downloads/resource-xmrw6.bin",
+      "versionCode": 65794,
+      "updatelogs": [
+        {
+          "version": "1.1.2",
+          "content": "修复了一些bug"
+        }
+      ]
     }
   },
   "ext": {
